@@ -1,0 +1,26 @@
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /usr/local/lib/python3.13/dist-packages/lpips/weights/v0.1/alex.pth
+[M2] vram=42.4GB micro_bs=8 grad_accum=2 use_checkpoint_2a=True
+[M2-2A] Loaded existing checkpoint checkpoints/bridge_flow_s2a.pt
+[M2-2B-NoKL] it=1/150 loss=-0.0000 rew=4.1798±0.1079 max=4.3204 | l1=1.346±0.009 ssim=0.748±0.010 lpips=1.301±0.013 id=0.830±0.097 seam=-0.046±0.001
+[M2-2B-NoKL] it=10/150 loss=0.0000 rew=4.2343±0.1484 max=4.4666 | l1=1.348±0.012 ssim=0.802±0.007 lpips=1.375±0.007 id=0.765±0.140 seam=-0.057±0.001
+[M2-2B-NoKL] it=20/150 loss=0.0000 rew=4.1386±0.1160 max=4.3236 | l1=1.251±0.023 ssim=0.743±0.008 lpips=1.326±0.018 id=0.887±0.100 seam=-0.070±0.003
+[M2-2B-NoKL] it=30/150 loss=0.0000 rew=4.5044±0.1261 max=4.6848 | l1=1.307±0.016 ssim=0.802±0.009 lpips=1.365±0.007 id=1.075±0.121 seam=-0.045±0.001
+[M2-2B-NoKL] it=40/150 loss=0.0000 rew=4.6066±0.0846 max=4.6958 | l1=1.355±0.010 ssim=0.823±0.006 lpips=1.391±0.008 id=1.086±0.080 seam=-0.049±0.001
+[M2-2B-NoKL] it=50/150 loss=-0.0000 rew=4.2029±0.1388 max=4.4577 | l1=1.323±0.010 ssim=0.790±0.007 lpips=1.344±0.013 id=0.800±0.132 seam=-0.053±0.001
+[M2-2B-NoKL] it=60/150 loss=0.0000 rew=4.1262±0.1682 max=4.3840 | l1=1.320±0.012 ssim=0.697±0.010 lpips=1.311±0.018 id=0.868±0.157 seam=-0.069±0.001
+[M2-2B-NoKL] it=70/150 loss=-0.0000 rew=4.2703±0.1734 max=4.5325 | l1=1.356±0.005 ssim=0.825±0.007 lpips=1.395±0.007 id=0.759±0.169 seam=-0.066±0.001
+[M2-2B-NoKL] it=80/150 loss=-0.0000 rew=4.4365±0.1055 max=4.5624 | l1=1.331±0.010 ssim=0.745±0.008 lpips=1.330±0.010 id=1.087±0.106 seam=-0.058±0.001
+[M2-2B-NoKL] it=90/150 loss=0.0000 rew=4.3563±0.0873 max=4.5066 | l1=1.201±0.021 ssim=0.743±0.009 lpips=1.266±0.018 id=1.198±0.082 seam=-0.052±0.001
+[M2-2B-NoKL] it=100/150 loss=-0.0000 rew=4.5536±0.0780 max=4.6679 | l1=1.351±0.009 ssim=0.786±0.009 lpips=1.363±0.010 id=1.110±0.071 seam=-0.057±0.001
+[M2-2B-NoKL] it=110/150 loss=0.0000 rew=4.4487±0.1375 max=4.6351 | l1=1.377±0.005 ssim=0.780±0.007 lpips=1.346±0.008 id=1.001±0.130 seam=-0.056±0.001
+[M2-2B-NoKL] it=120/150 loss=0.0000 rew=4.2211±0.1238 max=4.4049 | l1=1.294±0.015 ssim=0.756±0.012 lpips=1.309±0.012 id=0.911±0.104 seam=-0.049±0.001
+[M2-2B-NoKL] it=130/150 loss=0.0000 rew=4.3113±0.1119 max=4.4983 | l1=1.260±0.018 ssim=0.751±0.006 lpips=1.328±0.013 id=1.034±0.099 seam=-0.059±0.001
+[M2-2B-NoKL] it=140/150 loss=-0.0000 rew=4.2314±0.1690 max=4.4960 | l1=1.280±0.019 ssim=0.781±0.011 lpips=1.322±0.020 id=0.927±0.154 seam=-0.079±0.003
+[M2-2B-NoKL] it=150/150 loss=0.0000 rew=4.5306±0.1183 max=4.6865 | l1=1.337±0.016 ssim=0.808±0.007 lpips=1.355±0.010 id=1.090±0.106 seam=-0.058±0.001
+[M2] Finished stage 2b_nokl
