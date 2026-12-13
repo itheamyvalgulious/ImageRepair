@@ -1,0 +1,23 @@
+# 核心（本地 CPU 自检的最小依赖）
+torch>=2.1
+torchvision>=0.16
+numpy
+matplotlib
+
+# 评测指标（缺失时自动退化为 CPU 近似实现）
+lpips
+facenet-pytorch
+scikit-image
+scipy
+
+# 数据与骨干
+datasets
+diffusers          # SD-VAE latent 封装（Mini-MAR，已弃用路线）
+timm
+einops
+accelerate
+Pillow
+gdown              # 官方 celeba256_250000.pt 自动下载
+
+# 官方 IDDPM 权重解析（需从源码安装）
+# pip install git+https://github.com/openai/guided-diffusion.git
