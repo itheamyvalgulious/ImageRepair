@@ -66,3 +66,18 @@ python3 scripts/run_milestone4_report.py     # 重建 REPORT_SUMMARY.md（M1+M2�
 ```
 
 **文档版本**：2026-12-13 21:20 UTC，由执行 agent 在全部验收完成后写成。用户随时可能查看，保持诚实：所有数值均来自 `results/milestone2_flow_3paradigms.json` 与训练日志原文。
+
+---
+
+## 5. 后续清理记录（2026-12-13，用户确认后执行）
+
+`colab_out/` 由 27 GB 精简至 13 GB，删除了以下**不影响结果复现**的历史文件：
+
+| 已删除 | 体积 | 说明 |
+| :--- | ---: | :--- |
+| `checkpoints_v1_backup/` | 13 GB | 第一版失败权重（失败数值与根因已记录于 `plan.md` 第 3 章） |
+| `checkpoints/bridge_flow_s2a_resume.pt` | 2.1 GB | epoch 14 中间快照（final 为 epoch 15），且未保存优化器状态，无法续训 |
+| `results/m1_ckpt_*.pt` | 95 MB | 阶段一逐方法评测中间快照，指标已落库为 `results/milestone1_zero_shot.json` |
+| `data/latents/` | 219 MB | SD-VAE latent 缓存，可由 `scripts/run_milestone3.py` 重算 |
+
+**保留**：5 个主权重（`celeba256_250000.pt`、`bridge_flow_s2a.pt`、`bridge_flow_grpo.pt`、`bridge_flow_grpo_nokl.pt`、`bridge_flow_arcface_gan.pt`）与全部 6 个 Mini-MAR 权重（含 resume，用户要求保留负结果路线）。
